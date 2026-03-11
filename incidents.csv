@@ -1,0 +1,31 @@
+Id,titre,description,service,date
+1,Panne machine,Arrêt inattendu de la machine A3,Production,2022-05-15
+2,Défaut qualité,Lots non conformes détectés,Qualité,2023-02-20
+3,Rupture stock,Épuisement des composants C45,Logistique,2022-08-10
+4,Problème sécurité,Rambarde défectueuse zone B,Sécurité,2023-03-18
+5,Perte données,Corruption des fichiers de suivi,Informatique,2022-11-05
+6,Retard livraison,Client mécontent suite délai,Logistique,2023-04-12
+7,Erreur facturation,Montant incorrect facture F562,Finance,2023-01-22
+8,Panne électrique,Coupure secteur 3,Maintenance,2022-07-30
+9,Fuite hydraulique,Fuite circuit refroidissement,Production,2023-06-08
+10,Panne réseau,Perte connexion secteur Est,Informatique,2022-12-15
+11,Défaut assemblage,Composants mal alignés,Production,2023-05-22
+12,Erreur expédition,Colis envoyé mauvaise adresse,Logistique,2022-09-18
+13,Accident travail,Opérateur blessé légèrement,Sécurité,2023-07-05
+14,Problème fournisseur,Retard livraison matières premières,Approvisionnement,2022-10-28
+15,Panne climatisation,Surchauffe salle serveurs,Maintenance,2023-08-12
+16,Bug logiciel,Plantage application comptabilité,Informatique,2022-06-17
+17,Non-conformité,Audit qualité non validé,Qualité,2023-02-15
+18,Panne ascenseur,Blocage entre étages,Maintenance,2022-11-25
+19,Départ incendie,Début feu atelier peinture,Sécurité,2023-09-08
+20,Perte client,Résiliation contrat important,Commercial,2022-08-30
+21,Contamination,Présence particules étrangères,Production,2023-01-18
+22,Défaillance système,Arrêt ligne production A,Production,2022-12-05
+23,Vol matériel,Disparition ordinateurs portables,Sécurité,2023-04-28
+24,Panne imprimante,Blocage impressions urgentes,Administration,2022-07-12
+25,Arrêt production,Grève opérateurs ligne B,Ressources Humaines,2023-03-10
+26,Erreur logiciel,Corruption base de données clients,Informatique,2022-09-25
+27,Panne capteur,Mesures erronées température,Production,2023-05-15
+28,Problème administratif,Documents douaniers incomplets,Logistique,2022-10-08
+29,Dégât eau,Inondation sous-sol,Maintenance,2023-07-22
+30,Intrusion,Accès non autorisé bâtiment C,Sécurité,2022-11-30

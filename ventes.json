@@ -1,0 +1,8 @@
+[
+  {"id":  1, "ville":  "Casablanca", "produit":  "HP", "prix":  13000},
+  {"id":  2, "ville":  "Rabat", "produit":  "DELL", "prix":  23000},
+  {"id":  3, "ville":  "Casablanca", "produit":  "DELL", "prix":  24000},
+  {"id":  4, "ville":  "Rabat", "produit":  "MAC", "prix":  33000},
+  {"id":  5, "ville":  "Yaoundé", "produit":  "MAC", "prix":  150000},
+  {"id":  6, "ville":  "Douala", "produit":  "HP", "prix":  300000}
+]
